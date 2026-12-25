@@ -1,4 +1,4 @@
-﻿namespace ed2026b_milos
+﻿namespace ed2026b_sava
 {
     partial class Form1
     {

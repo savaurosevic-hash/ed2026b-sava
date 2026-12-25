@@ -5,7 +5,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Data.SqlClient;
 
-namespace ed2026b_milos
+namespace ed2026b_sava
 {
     internal class konekcija
     {

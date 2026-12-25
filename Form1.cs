@@ -9,7 +9,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Data.SqlClient;
 
-namespace ed2026b_milos
+namespace ed2026b_sava
 {
     public partial class Form1 : Form
     {
